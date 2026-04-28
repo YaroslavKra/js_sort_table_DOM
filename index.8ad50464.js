@@ -1,0 +1,2 @@
+var e=document.querySelector("table");e.addEventListener("click",function(t){var r=t.target.closest("thead th");if(r){var n=r.cellIndex,o=e.querySelector("tbody");Array.from(o.rows).sort(function(e,t){var r=e.cells[n].textContent.trim(),o=t.cells[n].textContent.trim();return isNaN(r)||isNaN(o)?r.localeCompare(o):Number(r)-Number(o)}).forEach(function(e){return o.appendChild(e)})}});
+//# sourceMappingURL=index.8ad50464.js.map
